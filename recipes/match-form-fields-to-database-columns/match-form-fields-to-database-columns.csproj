@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>MuPDF.NET.Cookbook.MatchFormFieldsToDatabaseColumns</RootNamespace>
+    <AssemblyName>match-form-fields-to-database-columns</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MuPDF.NET" Version="$(ArtifexMuPDFNetVersion)" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.11" />
+    <ProjectReference Include="..\..\Common\Cookbook.Common.csproj" />
+  </ItemGroup>
+</Project>

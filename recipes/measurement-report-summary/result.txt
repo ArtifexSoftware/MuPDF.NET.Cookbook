@@ -1,0 +1,12 @@
+Wrote sample_report.pdf with 6 pages and 120 readings
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.
+120 rows read: 116 in µm, 2 missing, 2 in other units, 2 out of spec (20.0–30.0 µm)
+  page 3: BRK-0409 Flange B ->  
+  page 6: BRK-0426 Flange B -> n/a 
+  page 3: BRK-0410 Flange C -> 0.98 mil
+  page 3: BRK-0411 Flange B -> 1.03 mil
+  page 2: BRK-0402 Web -> 31.4 µm
+  page 4: BRK-0417 Flange C -> 19.8 µm
+Summary added as page 7 of sample_report_summarised.pdf
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\measurement-report-summary\sample_report_summarised.pdf
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\measurement-report-summary\summary_preview.png

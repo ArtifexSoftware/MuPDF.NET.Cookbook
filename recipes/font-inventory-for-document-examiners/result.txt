@@ -1,0 +1,41 @@
+Charis SIL Regular       xref 9    tag UEPUMZ  embedded=True    82 chars  sizes [11]
+Nimbus Mono PS Regular   xref 15   tag DFWGHB  embedded=True    66 chars  sizes [10]
+Nimbus Sans Bold         xref 3    tag ARJMVK  embedded=True    20 chars  sizes [16]
+declared but not used: Times-Roman
+
+Page 1
+  Charis SIL Regular       xref 9    embedded        82 chars  "Statement of account for Northwind Compo"
+  Nimbus Mono PS Regular   xref 15   embedded        66 chars  "Invoice 1041 15 Jan 2026 8,200.00 Invoic"
+  Nimbus Sans Bold         xref 3    embedded        20 chars  "Halden Robotics Inc."
+  Times-Roman              declared but not used
+Page 2
+  Charis SIL Regular       xref 38   embedded       143 chars  "Payments received during the period are "
+Page 3
+  Charis SIL Italic        xref 27   embedded        19 chars  "Dana Hart, Accounts"
+  Charis SIL Regular       xref 9    embedded        44 chars  "Please remit the balance within thirty d"
+  Helvetica                xref 45   NOT embedded    20 chars  "RECEIVED 12 MAR 2026"
+Page 2 fonts differ from page 1: Charis SIL Regular
+Page 3 fonts differ from page 1: Charis SIL Italic, Charis SIL Regular, Helvetica
+- Nimbus Mono PS Regular is used only on page 1.
+- Nimbus Sans Bold is used only on page 1.
+- Charis SIL Italic is used only on page 3.
+- Helvetica is used only on page 3.
+- Charis SIL Regular is embedded as 2 separate font objects: xref 9 on pages 1, 3; xref 38 on page 2.
+- Helvetica is not embedded (page 3); viewers substitute a local font.
+- Page 1 declares Times-Roman, but none of its text uses it.
+- Page 2 uses a different font set from page 1.
+- Page 3 uses a different font set from page 1.
+page-001.png  1240 x 1755 px  sha256 def3cbc2b79ce0a7...
+page-002.png  1240 x 1755 px  sha256 05936ffa6daf590f...
+page-003.png  1240 x 1755 px  sha256 436cbe1c312983ab...
+fonts.csv
+index.html
+inventory.json
+page-001-fonts.png
+page-001.png
+page-002-fonts.png
+page-002.png
+page-003-fonts.png
+page-003.png
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\font-inventory-for-document-examiners\statement.pdf
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\font-inventory-for-document-examiners\font_inventory\index.html

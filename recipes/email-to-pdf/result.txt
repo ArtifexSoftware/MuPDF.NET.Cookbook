@@ -1,0 +1,8 @@
+wrote test.pdf
+test.pdf: 1 page(s), 68,000 bytes
+title: Purchase Order 4471
+author: Dana Hart <dana.hart@halden.example>
+embedded: po-4471-notes.txt
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\email-to-pdf\test.pdf
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\email-to-pdf\test.eml
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\email-to-pdf\email_preview.png

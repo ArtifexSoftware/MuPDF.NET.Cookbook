@@ -1,0 +1,46 @@
+15 page files in pages/ for a 16-page section:
+AD_harlow_motors_fullpage.pdf, back_sport.pdf, classified14.pdf, features8.pdf, features9.pdf, front_FINAL.pdf, news2.pdf, news3_v2.pdf, news4.pdf, news5.pdf, opinion.pdf, property13.pdf, puzzles.pdf, sport15.pdf, whats_on.pdf
+page    1  289 × 380 mm  front_FINAL.pdf
+page    2  289 × 380 mm  news2.pdf
+page    3  289 × 380 mm  news3_v2.pdf
+page    4  289 × 380 mm  news4.pdf
+page    5  289 × 380 mm  news5.pdf
+page    6  289 × 380 mm  opinion.pdf
+page    7  280 × 380 mm  AD_harlow_motors_fullpage.pdf
+page    8  289 × 380 mm  features8.pdf
+page    9  289 × 380 mm  features9.pdf
+page   10  289 × 380 mm  whats_on.pdf
+page   11  289 × 380 mm  puzzles.pdf
+page   13  289 × 380 mm  property13.pdf
+page   14  289 × 380 mm  classified14.pdf
+page   15  289 × 380 mm  sport15.pdf
+page   16  289 × 380 mm  back_sport.pdf
+15 of 16 pages placed
+no file problems
+sheet 1 outside  16 | 1
+sheet 1 inside    2 | 15
+sheet 2 outside  14 | 3
+sheet 2 inside    4 | 13
+sheet 3 outside  12 | 5
+sheet 3 inside    6 | 11
+sheet 4 outside  10 | 7
+sheet 4 inside    8 | 9
+sheet 1 outside  16 | 1   ok
+sheet 1 inside    2 | 15  ok
+sheet 2 outside  14 | 3   ok
+sheet 2 inside    4 | 13  ok
+sheet 3 outside  12 | 5   page 12 missing
+sheet 3 inside    6 | 11  ok
+sheet 4 outside  10 | 7   page 7 is 280 × 380 mm, job is 289 × 380 mm; pages 10 and 7 differ in size
+sheet 4 inside    8 | 9   ok
+proof.pdf: 8 spreads
+sheet 1 outside       16 | 1       ok
+sheet 1 inside         2 | 15      ok
+sheet 2 outside       14 | 3       ok
+sheet 2 inside         4 | 13      ok
+sheet 3 outside  MISSING | 5       flagged
+sheet 3 inside         6 | 11      ok
+sheet 4 outside       10 | 7       flagged
+sheet 4 inside         8 | 9       ok
+
+proof passed

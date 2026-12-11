@@ -1,0 +1,40 @@
+invoice_batch.pdf: 13 pages
+  1  INV-10231  1 of 1  Northwind Traders Ltd    0417
+  2  INV-10232  1 of 2  Bluebell Grocers         22
+  3  INV-10232  2 of 2                           
+  4  INV-10233  1 of 1  Harbor Hardware Co.      108
+  5  INV-10234  1 of 3  NORTHWIND TRADERS LTD.   0452
+  6  INV-10234  2 of 3                           
+  7  INV-10234  3 of 3                           
+  8  INV-10235  1 of 1  Bluebell Grocers         
+  9  INV-10236  1 of 2  Harbor Hardware Co.      
+ 10  INV-10236  2 of 2                           
+ 11  INV-10237  1 of 1  Northwind Traders Ltd    
+ 12  INV-10238  1 of 1  Bluebell Grocers         31
+ 13  INV-10239  1 of 1  Harbor Hardware Co.      112
+9 invoices in 13 pages
+
+INV-10231  pages 1      Northwind Traders Ltd    store 0417  
+INV-10232  pages 2-3    Bluebell Grocers         store 22    
+INV-10233  pages 4      Harbor Hardware Co.      store 108   
+INV-10234  pages 5-7    NORTHWIND TRADERS LTD.   store 0452  
+INV-10235  pages 8      Bluebell Grocers         store --    store number missing
+INV-10236  pages 9-10   Harbor Hardware Co.      store --    store number missing
+INV-10237  pages 11     Northwind Traders Ltd    store --    store number missing
+INV-10238  pages 12     Bluebell Grocers         store 31    
+INV-10239  pages 13     Harbor Hardware Co.      store 112   
+Northwind Traders Ltd    3 invoices,  5 pages   written as: ['NORTHWIND TRADERS LTD.', 'Northwind Traders Ltd']
+Bluebell Grocers         3 invoices,  4 pages   written as: ['Bluebell Grocers']
+Harbor Hardware Co.      3 invoices,  4 pages   written as: ['Harbor Hardware Co.']
+invoices_by_customer/northwind-traders.pdf: 3 invoices, 5 pages
+invoices_by_customer/bluebell-grocers.pdf: 3 invoices, 4 pages
+invoices_by_customer/harbor-hardware.pdf: 3 invoices, 4 pages
+3 of 9 invoices need review:
+  INV-10235  Bluebell Grocers       store number missing   invoices_by_customer/bluebell-grocers.pdf p.3
+  INV-10236  Harbor Hardware Co.    store number missing   invoices_by_customer/harbor-hardware.pdf p.2-3
+  INV-10237  Northwind Traders Ltd  store number missing   invoices_by_customer/northwind-traders.pdf p.5
+invoices_by_customer/northwind-traders.pdf: 5 pages, 3 invoices, all whole and in order
+invoices_by_customer/bluebell-grocers.pdf: 4 pages, 3 invoices, all whole and in order
+invoices_by_customer/harbor-hardware.pdf: 4 pages, 3 invoices, all whole and in order
+
+all 13 batch pages are in exactly one customer file

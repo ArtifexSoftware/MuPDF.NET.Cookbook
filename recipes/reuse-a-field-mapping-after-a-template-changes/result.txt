@@ -1,0 +1,48 @@
+12 entries in mapping_v1.json
+customer_name     'Customer name:'       found                page 1
+account_number    'Account number:'      DISAPPEARED          
+phone             'Phone:'               found                page 1
+email             'Email:'               found                page 1
+equipment         'Equipment:'           found                page 1
+serial_number     'Serial number:'       found                page 1
+rental_start      'Rental start:'        found                page 1
+rental_end        'Rental end:'          found                page 1
+daily_rate        'Daily rate:'          found                page 1
+deposit           'Deposit:'             found                page 1
+delivery_address  'Delivery address:'    found                page 2
+signed_on         'Date:'                AMBIGUOUS, 2 times   page 1, page 1
+new labels on the revised form: Customer ID:, Purchase order:, Time window:, Delivery instructions:
+labels that now occur more often: Date:
+customer_name     moved        page 1, shifted (0.0, 40.1)
+account_number    disappeared  
+                  label 'Account number:' not on the revised form
+phone             moved        page 1, shifted (270.0, 40.1)
+email             moved        page 1, shifted (-270.0, 40.1)
+equipment         check        page 1, shifted (0.0, 40.1)
+                  input area overlaps text: Purchase order:
+                  input area is not on a blank line
+serial_number     moved        page 1, shifted (0.0, 40.1)
+rental_start      moved        page 1, shifted (0.0, 40.0)
+rental_end        moved        page 1, shifted (0.0, 40.0)
+daily_rate        moved        page 1, shifted (0.0, 40.0)
+deposit           moved        page 1, shifted (0.0, 40.0)
+delivery_address  moved        page 2, shifted (0.0, -240.0)
+signed_on         ambiguous    
+                  label 'Date:' occurs 2 times: page 1 at y=419, page 1 at y=509
+customer_name     moved        page 1, shifted (0.0, 40.1)
+account_number    moved        page 1, shifted (-16.7, 40.1)
+phone             moved        page 1, shifted (270.0, 40.1)
+email             moved        page 1, shifted (-270.0, 40.1)
+equipment         moved        page 1, shifted (0.0, 40.1)
+serial_number     moved        page 1, shifted (0.0, 40.1)
+rental_start      moved        page 1, shifted (0.0, 40.0)
+rental_end        moved        page 1, shifted (0.0, 40.0)
+daily_rate        moved        page 1, shifted (0.0, 40.0)
+deposit           moved        page 1, shifted (0.0, 40.0)
+delivery_address  moved        page 2, shifted (0.0, -240.0)
+signed_on         moved        page 1, shifted (0.0, 60.0)
+
+saved mapping_v2.json
+filled_v2.pdf passed: all 12 values read back from their input areas
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\reuse-a-field-mapping-after-a-template-changes\mapping_v2.json
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\reuse-a-field-mapping-after-a-template-changes\filled_v2.pdf

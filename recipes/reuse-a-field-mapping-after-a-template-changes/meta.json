@@ -1,0 +1,16 @@
+{
+  "title": "Reuse a Field Mapping After a PDF Template Changes",
+  "description": "Find the labels of an existing coordinate mapping on a revised template, move each input area with its label, flag labels that disappeared or now occur twice, and test the new mapping with a record.",
+  "tags": [
+    "Templates",
+    "Text",
+    "Layout",
+    "PDF",
+    "Verification"
+  ],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "pythonSlug": "reuse-a-field-mapping-after-a-template-changes"
+}

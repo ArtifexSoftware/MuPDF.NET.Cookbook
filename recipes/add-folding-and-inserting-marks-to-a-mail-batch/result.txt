@@ -1,0 +1,39 @@
+7 recipients; letters: ['C-1041.pdf', 'C-1042.pdf', 'C-1043.pdf', 'C-1044.pdf', 'C-1045.pdf', 'C-1046.pdf', 'C-1047.pdf']
+paper: Rect(0, 0, 595.27563, 841.8898)
+clear zone: Rect(5.6692915, 266.4567, 62.362206, 374.17325)
+  benchmark  y  283.46 to  284.88 pt   x  17.01 to  45.35 pt
+  end_of_set y  295.46 to  296.88 pt   x  17.01 to  45.35 pt
+  seq1       y  307.46 to  308.88 pt   x  17.01 to  45.35 pt
+  seq2       y  319.46 to  320.88 pt   x  17.01 to  45.35 pt
+  seq4       y  331.46 to  332.88 pt   x  17.01 to  45.35 pt
+  parity     y  343.46 to  344.88 pt   x  17.01 to  45.35 pt
+  safety     y  355.46 to  356.88 pt   x  17.01 to  45.35 pt
+ 1 C-1043  2 pages  ok
+ 2 C-1041  1 page   ok
+ 3 C-1047  3 pages  ok
+ 4 C-1044  2 pages  HOLD: page 1 prints in the clear zone: drawing at (40.0, 40.0, 40.0, 802.0)
+ 5 C-1042  4 pages  ok
+ 6 C-1046  1 page   HOLD: page 1 is 216 x 279 mm, not 210 x 297 mm
+ 7 C-1045  2 pages  ok
+5 letters, 14 pages, 7 sheets
+  sheet  1: front is page  1  C-1043  sheet 1 of 1
+  sheet  2: front is page  3  C-1041  sheet 1 of 1
+  sheet  3: front is page  5  C-1047  sheet 1 of 2
+  sheet  4: front is page  7  C-1047  sheet 2 of 2
+  sheet  5: front is page  9  C-1042  sheet 1 of 2
+  sheet  6: front is page 11  C-1042  sheet 2 of 2
+  sheet  7: front is page 13  C-1045  sheet 1 of 1
+envelope: C-1043  1 sheet(s)
+envelope: C-1041  1 sheet(s)
+envelope: C-1047  2 sheet(s)
+envelope: C-1042  2 sheet(s)
+envelope: C-1045  1 sheet(s)
+
+batch.pdf passed: 5 envelopes in mailing order, every mark within 0.2 mm of the layout, nothing else in the clear zone
+bad_outline.pdf: 48 problems
+   - page 1: mark at y 99.82 mm, 10.35 x 0.85 mm, doesn't match benchmark at y 100.00 mm, 10.00 x 0.50 mm
+   - page 1: mark at y 104.06 mm, 10.35 x 0.85 mm, doesn't match end_of_set at y 104.23 mm, 10.00 x 0.50 mm
+   - page 1: mark at y 108.29 mm, 10.35 x 0.85 mm, doesn't match seq1 at y 108.47 mm, 10.00 x 0.50 mm
+   ... and 45 more
+bad_order.pdf: 1 problems
+   - sets read from marks [('C-1047', 1), (None, 1), ('C-1041', 2), ('C-1042', 2), ('C-1045', 1)], expected [('C-1043', 1), ('C-1041', 1), ('C-1047', 2), ('C-1042', 2), ('C-1045', 1)]
