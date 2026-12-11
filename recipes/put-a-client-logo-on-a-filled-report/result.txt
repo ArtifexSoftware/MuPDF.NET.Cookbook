@@ -1,0 +1,35 @@
+filled/harbor_pine.pdf   logo logos/harbor_pine.png  720 x 200 px
+filled/kestrel.pdf       logo logos/kestrel.jpg      300 x 430 px
+filled/mill_lane.pdf     logo logos/mill_lane.png    90 x 90 px
+page 1  client_name      Harbor & Pine Family Dental
+page 1  site_address     41 Quay Street, Port Ellis
+page 1  period           Q3 2026
+page 1  account_manager  Dana Whitlock
+page 1  visits           12
+page 1  open_issues      1 (HVAC filter backorder)
+page 2  summary          All scheduled visits completed. Sterilization room extractor
+page 2  next_visit       14 Oct 2026
+page 2  approved_by      R. Osei
+page 2  approved_on      02 Oct 2026
+
+logo box on page 2: Rect(355.0, 60.0, 535.0, 150.0) (180 x 90 pt)
+placeholder xref: 43
+images on page 1: [(7, Rect(60.0, 50.0, 240.0, 102.0))]
+logos/harbor_pine.png   720 x 200  px -> 168.0 x  46.7 pt at (361.0, 81.7)   309 dpi  ok
+logos/kestrel.jpg       300 x 430  px ->  54.4 x  78.0 pt at (417.8, 66.0)   397 dpi  ok
+logos/mill_lane.png      90 x 90   px ->  78.0 x  78.0 pt at (406.0, 66.0)    83 dpi  low resolution: 83 dpi at this size (want 150+)
+saved with_logo/harbor_pine.pdf
+saved with_logo/kestrel.pdf
+saved with_logo/mill_lane.pdf
+with_logo/harbor_pine.pdf: ready (10 fields unchanged)
+with_logo/kestrel.pdf: ready (10 fields unchanged)
+with_logo/mill_lane.pdf: check logo (10 fields unchanged)
+   - low resolution: 83 dpi at this size (want 150+)
+
+all reports passed: field values unchanged, pages unchanged outside the box, logos in proportion
+- field approved_by is missing
+- field approved_on is missing
+- field next_visit is missing
+- field summary is missing
+- page 2 looks different outside the logo box (9876 color values)
+- logo is stretched: ratio 2.000, file 3.600

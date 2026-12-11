@@ -1,0 +1,93 @@
+From:    Grassland Supplies <accounts@grassland.example>
+Subject: Invoice SI-4471 for PO-0098
+Attachment: SI-4471.pdf, 1 page, 15,422 bytes
+Text in the SHIP TO box:
+  Daisy Moofield
+  Unit 4, Buttercup Barns
+  12 Clover Lane
+  Moocaster ZZ99 2BB
+  United Kingdom
+  Tel: +44 113 496 0123
+
+  firstName    Daisy
+  lastName     Moofield
+  address1     Unit 4, Buttercup Barns
+  address2     12 Clover Lane
+  city         Moocaster
+  zip          ZZ99 2BB
+  countryCode  GB
+  phone        +441134960123
+KH-1042     6 x  12.50 GBP  Linen cushion cover, 45 x 45 cm, sage
+KH-2210    12 x   6.75 GBP  Stoneware mug, speckled white
+(blank)     2 x  34.00 GBP  Oak serving board with leather hanging strap, large
+KH-3305     3 x  48.00 GBP  Wool throw, charcoal
+KH-0871    10 x   9.20 GBP  Beeswax candle, set of 3
+{
+  "input": {
+    "note": "From supplier invoice SI-4471 (Grassland Supplies), PO PO-0098",
+    "shippingAddress": {
+      "firstName": "Daisy",
+      "lastName": "Moofield",
+      "address1": "Unit 4, Buttercup Barns",
+      "address2": "12 Clover Lane",
+      "city": "Moocaster",
+      "zip": "ZZ99 2BB",
+      "countryCode": "GB",
+      "phone": "+441134960123"
+    },
+    "lineItems": [
+      {
+        "title": "Linen cushion cover, 45 x 45 cm, sage",
+        "sku": "KH-1042",
+        "quantity": 6,
+        "originalUnitPriceWithCurrency": {
+          "amount": "12.50",
+          "currencyCode": "GBP"
+        }
+      },
+      {
+        "title": "Stoneware mug, speckled white",
+        "sku": "KH-2210",
+        "quantity": 12,
+        "originalUnitPriceWithCurrency": {
+          "amount": "6.75",
+          "currencyCode": "GBP"
+        }
+      },
+      {
+        "title": "Oak serving board with leather hanging strap, large",
+        "sku": "",
+        "quantity": 2,
+        "originalUnitPriceWithCurrency": {
+          "amount": "34.00",
+          "currencyCode": "GBP"
+        }
+      },
+      {
+        "title": "Wool throw, charcoal",
+        "sku": "KH-3305",
+        "quantity": 3,
+        "originalUnitPriceWithCurrency": {
+          "amount": "48.00",
+          "currencyCode": "GBP"
+        }
+      },
+      {
+        "title": "Beeswax candle, set of 3",
+        "sku": "KH-0871",
+        "quantity": 10,
+        "originalUnitPriceWithCurrency": {
+          "amount": "9.20",
+          "currencyCode": "GBP"
+        }
+      }
+    ]
+  }
+}
+
+1 line(s) with no item code, sent with a blank sku: ['Oak serving board with leather hanging strap, large']
+5 line items, 33 units, total 460.00 = invoice subtotal 460.00
+all checks passed
+Saved: Output\supplier-invoice-email-to-shopify-draft-order\draft_order.json
+Saved: Output\supplier-invoice-email-to-shopify-draft-order\invoice_preview.png
+Saved: Output\supplier-invoice-email-to-shopify-draft-order\supplier_invoice.eml

@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup Label="Artifex package versions">
+    <!-- Native MuPDF (wrappers in 4.2.0 match 1.28.6, not 1.28.7). -->
+    <ArtifexMuPDFVersion>1.28.6</ArtifexMuPDFVersion>
+    <ArtifexMuPDFNetVersion>4.2.0</ArtifexMuPDFNetVersion>
+  </PropertyGroup>
+</Project>

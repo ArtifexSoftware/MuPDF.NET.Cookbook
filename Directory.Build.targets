@@ -1,0 +1,34 @@
+<Project>
+  <!--
+    MuPDF.NET 4.2.0 wrappers match NativeAssets 1.28.6. If 1.28.7 is also in the
+    NuGet cache, the package copy glob can drop the wrong mupdfcsharp.dll into
+    output (EntryPointNotFoundException: FZ_BLEND_MODEMASK_get). Always overwrite
+    from the pinned native version.
+  -->
+  <Target Name="OverwriteMuPDFNativesFromPinnedVersion"
+          AfterTargets="Build">
+    <PropertyGroup>
+      <_MuPDFNativeRid Condition="'$(MuPDFNativeAssetsRuntimeId)' != ''">$(MuPDFNativeAssetsRuntimeId)</_MuPDFNativeRid>
+      <_MuPDFNativeRid Condition="'$(_MuPDFNativeRid)' == ''">$(RuntimeIdentifier)</_MuPDFNativeRid>
+      <_MuPDFNativePkgId Condition="'$(MuPDFNativeAssetsPackageId)' != ''">$(MuPDFNativeAssetsPackageId)</_MuPDFNativePkgId>
+      <_MuPDFNativePkgId Condition="'$(_MuPDFNativePkgId)' == '' and '$(_MuPDFNativeRid)' == 'win-x64'">MuPDF.NativeAssets.Windows.x64</_MuPDFNativePkgId>
+      <_MuPDFNativePkgId Condition="'$(_MuPDFNativePkgId)' == '' and '$(_MuPDFNativeRid)' == 'win-x86'">MuPDF.NativeAssets.Windows.x86</_MuPDFNativePkgId>
+      <_MuPDFNativePkgId Condition="'$(_MuPDFNativePkgId)' == '' and '$(_MuPDFNativeRid)' == 'linux-x64'">MuPDF.NativeAssets.Linux.x64</_MuPDFNativePkgId>
+      <_MuPDFNativePkgId Condition="'$(_MuPDFNativePkgId)' == '' and '$(_MuPDFNativeRid)' == 'linux-arm64'">MuPDF.NativeAssets.Linux.arm64</_MuPDFNativePkgId>
+      <_MuPDFNativePkgId Condition="'$(_MuPDFNativePkgId)' == '' and '$(_MuPDFNativeRid)' == 'linux-arm'">MuPDF.NativeAssets.Linux.arm</_MuPDFNativePkgId>
+      <_MuPDFNativePkgId Condition="'$(_MuPDFNativePkgId)' == '' and '$(_MuPDFNativeRid)' == 'osx-x64'">MuPDF.NativeAssets.macOS.x64</_MuPDFNativePkgId>
+      <_MuPDFNativePkgId Condition="'$(_MuPDFNativePkgId)' == '' and '$(_MuPDFNativeRid)' == 'osx-arm64'">MuPDF.NativeAssets.macOS.arm64</_MuPDFNativePkgId>
+      <_MuPDFNativeVer Condition="'$(MuPDFNativeAssetsPackageVersion)' != ''">$(MuPDFNativeAssetsPackageVersion)</_MuPDFNativeVer>
+      <_MuPDFNativeVer Condition="'$(_MuPDFNativeVer)' == ''">$(ArtifexMuPDFVersion)</_MuPDFNativeVer>
+      <_MuPDFNativeDir Condition="'$(_MuPDFNativePkgId)' != '' and '$(_MuPDFNativeVer)' != ''">$(NuGetPackageRoot)$([System.String]::Copy('$(_MuPDFNativePkgId)').ToLowerInvariant())\$(_MuPDFNativeVer)\runtimes\$(_MuPDFNativeRid)\native\</_MuPDFNativeDir>
+    </PropertyGroup>
+    <ItemGroup Condition="'$(_MuPDFNativeDir)' != '' and Exists('$(_MuPDFNativeDir)')">
+      <_MuPDFPinnedNative Include="$(_MuPDFNativeDir)*.*" />
+    </ItemGroup>
+    <Copy SourceFiles="@(_MuPDFPinnedNative)"
+          DestinationFolder="$(OutputPath)"
+          SkipUnchangedFiles="false"
+          OverwriteReadOnlyFiles="true"
+          Condition="'@(_MuPDFPinnedNative)' != ''" />
+  </Target>
+</Project>

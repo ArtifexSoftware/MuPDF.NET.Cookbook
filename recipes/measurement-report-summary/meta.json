@@ -1,0 +1,14 @@
+{
+  "title": "Turning a PDF Measurement Report into a Reviewable Summary",
+  "description": "Read every table in a PDF report and append a final page that answers the reviewer's first questions: how many readings, the range, the mean, and what's wrong with the data.",
+  "tags": [
+    "Legal",
+    "Processing",
+    "Grounding"
+  ],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "pythonSlug": "measurement-report-summary"
+}

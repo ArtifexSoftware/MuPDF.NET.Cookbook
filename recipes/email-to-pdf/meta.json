@@ -1,0 +1,14 @@
+{
+  "title": "Convert an email to a PDF",
+  "description": "Turn an email into a PDF document using MuPDF.NET.",
+  "tags": [
+    "Email",
+    "PDF",
+    "MuPDF.NET"
+  ],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "pythonSlug": "email-to-pdf"
+}

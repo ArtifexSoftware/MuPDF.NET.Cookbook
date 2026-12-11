@@ -1,0 +1,50 @@
+contract.pdf: 20 pages, 4,167,479 bytes
+page  1       1,538 bytes
+page  2       1,548 bytes
+page  3       1,546 bytes
+page  4       1,547 bytes
+page  5       1,549 bytes
+page  6       1,542 bytes
+page  7       1,549 bytes
+page  8       1,548 bytes
+page  9       1,556 bytes
+page 10       1,551 bytes
+page 11       1,550 bytes
+page 12       1,557 bytes
+page 13       1,549 bytes
+page 14       1,548 bytes
+page 15     378,277 bytes
+page 16     392,238 bytes
+page 17     392,259 bytes
+page 18   3,000,282 bytes  OVER LIMIT on its own
+page 19       1,560 bytes
+page 20       1,561 bytes
+
+page 18 images: 2400 x 1800 px at 600 dpi
+part 1: pages 1-16     779,489 bytes
+part 2: pages 17-17     392,259 bytes
+part 3: pages 18-18   3,000,282 bytes  OVER LIMIT
+part 4: pages 19-20       2,417 bytes
+contract_part01_p001-016.pdf        779,489 bytes  pages 1-16
+contract_part02_p017-017.pdf        392,259 bytes  pages 17-17
+contract_part03_p018-018.pdf      3,000,282 bytes  pages 18-18  OVER LIMIT
+contract_part04_p019-020.pdf          2,417 bytes  pages 19-20
+
+oversized pages: page 18 (3,000,282 bytes)
+original page 18 -> part 3 page 1
+part 3: 3,000,282 -> 865,708 bytes at 300 dpi, now fits
+contract_part01_p001-016.pdf        779,489 bytes    78% of limit  ok
+contract_part02_p017-017.pdf        392,259 bytes    39% of limit  ok
+contract_part03_p018-018.pdf        865,708 bytes    87% of limit  ok
+contract_part04_p019-020.pdf          2,417 bytes     0% of limit  ok
+
+4 parts, 20 pages, all checks passed
+part 1 page 14 -> contract page 14  14. General
+part 1 page 15 -> contract page 15  Signature page (scanned)
+part 1 page 16 -> contract page 16  Exhibit A: Certificate of insurance (scanned)
+part 2 page 1 -> contract page 17  Exhibit B: Bank details (scanned)
+part 3 page 1 -> contract page 18  Exhibit C: Site plan (scanned at 600 dpi)
+part 4 page 1 -> contract page 19  Schedule 1: Pricing
+part 4 page 2 -> contract page 20  Schedule 2: Contacts
+Saved: Output\split-a-contract-to-fit-an-upload-limit\contract.pdf
+Saved: Output\split-a-contract-to-fit-an-upload-limit\parts\manifest.json

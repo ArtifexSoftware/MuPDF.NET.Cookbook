@@ -1,0 +1,26 @@
+9 names in roster.csv
+fits              40 pt  Ana Li                                         119 of 576 pt
+fits              40 pt  Tomás O'Connell                                301 of 576 pt
+fits              40 pt  María José García-Hernández                    520 of 576 pt
+fits              40 pt  Łukasz Brzęczyszczykiewicz                     485 of 576 pt
+reduced         38.0 pt  Dr. Oluwaseun Adebayo-Okonkwo                  569 of 576 pt
+fits              40 pt  Siobhán Ní Mhaonaigh                           396 of 576 pt
+reduced         26.5 pt  Alexandra Konstantina Papadopoulou-Richardson  576 of 576 pt
+too long           --    Maximiliana Theodora Evangelina Constantinopo  669 pt wide at 20 pt, space is 576 pt
+missing glyphs     --    陈伟                                             font has no glyph for 陈 伟
+certificates.pdf: 7 certificates
+7 certificates made, 2 names need attention:
+  Maximiliana Theodora Evangelina Constantinopoulou-Fairweather-Ashworth: too long (669 pt wide at 20 pt, space is 576 pt)
+  陈伟: missing glyphs (font has no glyph for 陈 伟)
+page 1    40 pt  240.5 pt clear left, 240.5 pt clear right  Ana Li
+page 2    40 pt  149.4 pt clear left, 149.4 pt clear right  Tomás O'Connell
+page 3    40 pt   40.0 pt clear left,  40.0 pt clear right  María José García-Hernández
+page 4    40 pt   57.3 pt clear left,  57.3 pt clear right  Łukasz Brzęczyszczykiewicz
+page 5  38.0 pt   15.5 pt clear left,  15.5 pt clear right  Dr. Oluwaseun Adebayo-Okonkwo
+page 6    40 pt  102.2 pt clear left, 102.2 pt clear right  Siobhán Ní Mhaonaigh
+page 7  26.5 pt   12.1 pt clear left,  12.1 pt clear right  Alexandra Konstantina Papadopoulou-Richardson
+
+all certificates passed
+Saved: Output\make-certificates-from-a-roster\certificates.pdf
+Saved: Output\make-certificates-from-a-roster\certificates_report.csv
+Saved: Output\make-certificates-from-a-roster\certificate_preview.png

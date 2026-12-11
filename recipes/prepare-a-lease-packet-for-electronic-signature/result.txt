@@ -1,0 +1,36 @@
+3 tenant records in tenants.csv
+page 1  Text       tenant_name          required
+page 1  Text       tenant_email         required
+page 1  Text       tenant_phone         optional
+page 1  Text       property_address     required
+page 1  Text       unit                 required
+page 1  Text       lease_start          required
+page 1  Text       lease_end            required
+page 1  Text       monthly_rent         required
+page 1  Text       security_deposit     required
+page 1  Text       occupants            required
+page 1  CheckBox   pets                 optional
+page 1  CheckBox   parking              optional
+page 1  Text       parking_space        optional
+page 2  Signature  tenant_signature     signing service
+page 2  Text       tenant_sign_date     signing service
+page 2  Signature  landlord_signature   signing service
+T-1041 {'lease_start': 'January 1, 2027', 'monthly_rent': '$1,850.00', 'pets': False, 'parking': True}
+T-1042 {'lease_start': 'February 1, 2027', 'monthly_rent': '$1,725.00', 'pets': True, 'parking': False}
+T-1043 {'lease_start': 'January 15, 2027', 'monthly_rent': '$2,100.00', 'pets': True, 'parking': True}
+saved packets/lease_T-1041.pdf
+saved packets/lease_T-1042.pdf
+saved packets/lease_T-1043.pdf
+packets/lease_T-1041.pdf: ready
+packets/lease_T-1042.pdf: 2 problem(s)
+     tenant_email: required field is blank
+     lease_end: required field is blank
+packets/lease_T-1043.pdf: 1 problem(s)
+     property_address: does not fit the field; the signer sees 'Harbourview Garden Cottages, Building C, 18 Lighthouse Lane, Upper Harbour District, Port Ellis, WA 9'
+T-1041  ready            ready/lease_T-1041.pdf
+T-1042  needs_attention  needs_attention/lease_T-1042.pdf
+T-1043  needs_attention  needs_attention/lease_T-1043.pdf
+
+1 signing request(s) in signing_requests.json. The first one:
+  1. tenant: Maria Delgado <maria.delgado@example.com>, signs tenant_signature (page 2), tenant_sign_date (page 2)
+  2. landlord: Harbourview Property Management LLC <leasing@example.com>, signs landlord_signature (page 2)

@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>MuPDF.NET.Cookbook.SplitAnInvoiceBatchByBillingCustomer</RootNamespace>
+    <AssemblyName>split-an-invoice-batch-by-billing-customer</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MuPDF.NET" Version="$(ArtifexMuPDFNetVersion)" />
+    <ProjectReference Include="..\..\Common\Cookbook.Common.csproj" />
+  </ItemGroup>
+</Project>
