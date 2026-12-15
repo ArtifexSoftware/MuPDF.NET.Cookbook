@@ -1,0 +1,14 @@
+{
+  "title": "Editing Form Fields in a PDF",
+  "description": "Guide on how to edit form fields in a PDF using MuPDF.NET, including updating values and saving changes.",
+  "tags": [
+    "Processing",
+    "Forms",
+    "MuPDF.NET 4.2"
+  ],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "pythonSlug": "form-fields"
+}

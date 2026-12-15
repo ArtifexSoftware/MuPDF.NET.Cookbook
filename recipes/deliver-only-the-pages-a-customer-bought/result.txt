@@ -1,0 +1,37 @@
+9 pages in plans_vol1.pdf; search_for('WP-1205') on pages [7]
+7 pages in plans_vol2.pdf; search_for('WP-1205') on pages [1, 2]
+WP-1201  Shaker side table    plans_vol1.pdf  pages 2-3
+WP-1202  Garden bench         plans_vol1.pdf  pages 4-6
+WP-1203  Floating wall shelf  plans_vol1.pdf  pages 7
+WP-1204  Tool chest           plans_vol1.pdf  pages 8-9
+WP-1205  Step stool           plans_vol2.pdf  pages 2
+WP-1206  Bookcase             plans_vol2.pdf  pages 3-5
+WP-1207  Workbench            plans_vol2.pdf  pages 6-7
+problems: none
+ORD-5531  Rivera Joinery: release
+   'WP-1202'        -> WP-1202   known
+   'wp1206'         -> WP-1206   known
+   'WP 1203'        -> WP-1203   known
+   'WP-1204-PDF'    -> WP-1204   known
+ORD-5532  Ana Kowalczyk: HOLD
+   'WP-1205'        -> WP-1205   known
+   'WP-1260'        -> WP-1260   unknown
+   'WP-1207'        -> WP-1207   known
+   'WP-1207'        -> WP-1207   duplicate
+   flag: 'WP-1260' is not in the collection; did they mean WP-1207 or WP-1206?
+   note: WP-1207 ordered more than once; delivered once
+ORD-5531: release  products ['WP-1202', 'WP-1206', 'WP-1203', 'WP-1204']
+ORD-5532: release  products ['WP-1205', 'WP-1206', 'WP-1207']
+held orders: 0
+delivery/ORD-5531.pdf: 4 products, 10 pages, 0 links
+delivery/ORD-5532.pdf: 3 products, 7 pages, 0 links
+delivery/ORD-5531.pdf: ready to release (10 pages, products ['WP-1202', 'WP-1206', 'WP-1203', 'WP-1204'])
+delivery/ORD-5532.pdf: ready to release (7 pages, products ['WP-1205', 'WP-1206', 'WP-1207'])
+naive_ORD-5532.pdf: 11 pages, 7 problems
+   - page 1 is not this order's cover
+   - page 1 is WP-1203, which was not bought
+   - page 2 belongs to no product
+   - page 4 belongs to no product
+   - page 8 belongs to no product
+   - products in file ['WP-1203', 'WP-1205', 'WP-1206', 'WP-1205', 'WP-1207'], ordered ['WP-1205', 'WP-1206', 'WP-1207']
+   - no license line on pages [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]

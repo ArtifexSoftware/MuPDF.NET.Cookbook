@@ -1,0 +1,14 @@
+{
+  "title": "Convert a PDF to Markdown for RAG",
+  "description": "Turn a PDF into structured Markdown and token-sized chunks ready for embedding, using MuPDF.NET locally with no GPU or API key.",
+  "tags": [
+    "Markdown",
+    "RAG",
+    "Chunking"
+  ],
+  "level": "Beginner",
+  "author": "Artifex",
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "pythonSlug": "pdf-to-markdown-rag"
+}

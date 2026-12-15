@@ -1,0 +1,53 @@
+Customer.Name.First       'John'
+Customer.Name.Last        'Doe'
+Customer.Fullname         'John Doe'
+Customer.Address.Street   '123 Birch Street'
+Customer.Address.City     'Lakeside'
+Customer.WordOfMouth      'Yes'
+Customer.MaritalStatus    'married'
+field,type,format,editable,choices,current_value,new_value
+Customer.Name.First,text,string,yes,,John,Jane
+Customer.Name.Last,text,string,yes,,Doe,Miller
+Customer.Fullname,text,string,yes,,John Doe,
+Customer.Address.Street,text,string,yes,,123 Birch Street,
+Customer.Address.City,text,string,yes,,Lakeside,
+Customer.WordOfMouth,checkbox,boolean,yes,,Yes,
+Customer.MaritalStatus,radio,string,yes,married|single,married,single
+Customer.Name.First       'John'
+Customer.Name.Last        'Doe'
+Customer.Fullname         'John Doe'
+Customer.Address.Street   '123 Birch Street'
+Customer.Address.City     'Lakeside'
+Customer.WordOfMouth      'Yes'
+Customer.MaritalStatus    'married'
+Fields successfully updated: 3.
+from_csv(temp.csv) completed.
+Customer.Name.First       'Jane'
+Customer.Name.Last        'Miller'
+Customer.Fullname         'Jane Miller'
+Customer.Address.Street   '123 Birch Street'
+Customer.Address.City     'Lakeside'
+Customer.WordOfMouth      'Yes'
+Customer.MaritalStatus    'single'
+Found PDF specification issues:
+   flat RBGs: 0
+   flat fields: 0
+   field-widgets: 6
+Repair is recommended.
+
+0 remaining field-widgets
+Found PDF specification issues:
+   flat RBGs: 0
+   flat fields: 0
+   field-widgets: 6
+Repair has been requested ...
+Repairs applied in 0.01 seconds.
+Found PDF specification issues:
+   flat RBGs: 1
+   flat fields: 0
+   field-widgets: 0
+Repair has been requested ...
+Repairs applied in 0.00 seconds.
+0 remaining flat RBGs
+Saved: Output\form-fields\Customer-Info-2.pdf
+Saved: Output\form-fields\temp.csv

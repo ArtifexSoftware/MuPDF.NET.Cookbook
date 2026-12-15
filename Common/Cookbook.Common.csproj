@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>MuPDF.NET.Cookbook.Common</RootNamespace>
+    <AssemblyName>Cookbook.Common</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MuPDF.NET" Version="$(ArtifexMuPDFNetVersion)" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,29 @@
+made annual_report_2025.pdf and annual_report_2026.pdf
+last year: 'Consolidated income statement' page 2, 'In thousands of dollars', 11 lines, periods [2025, 2024]
+last year: 'Consolidated balance sheet' page 3, 'In thousands of dollars', 11 lines, periods [2025, 2024]
+this year: 'Consolidated income statement' page 3, 'In thousands of dollars', 11 lines, periods [2026, 2025]
+this year: 'Consolidated balance sheet' page 4, 'In thousands of dollars', 11 lines, periods [2026, 2025]
+not found          Distribution costs                 (4,120)
+restated           Administrative expenses            (6,520) was (6,350) (last year p.2)
+restated           Research and development           (3,810) was (3,980) (last year p.2)
+difference         Income tax                           (780) was (870) (last year p.2)
+marked, unchanged  Intangible assets                    3,200 was 3,200 (last year p.3)
+difference         Trade receivables                    9,210 was 9,120 (last year p.3)
+unused last year   Selling and distribution costs   (last year p.2)
+
+16 of 22 lines agree
+restated           Administrative expenses            (6,520) was (6,350) (last year p.2)
+restated           Research and development           (3,810) was (3,980) (last year p.2)
+difference         Income tax                           (780) was (870) (last year p.2)
+marked, unchanged  Intangible assets                    3,200 was 3,200 (last year p.3)
+difference         Trade receivables                    9,210 was 9,120 (last year p.3)
+
+17 of 22 lines agree
+lines different by position: 22 of 22
+5 findings highlighted in annual_report_2026_reviewed.pdf
+annual_report_2026_reviewed.pdf passed: 2 difference, 2 restated, 1 marked, unchanged - 17 lines agree and have no highlight
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\check-prior-year-figures-against-last-years-report\annual_report_2026_reviewed.pdf
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\check-prior-year-figures-against-last-years-report\prior_year_review.csv
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\check-prior-year-figures-against-last-years-report\income_2026.png
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\check-prior-year-figures-against-last-years-report\reviewed_page3.png
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\check-prior-year-figures-against-last-years-report\reviewed_page4.png

@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>MuPDF.NET.Cookbook.AddFoldingAndInsertingMarksToAMailBatch</RootNamespace>
+    <AssemblyName>add-folding-and-inserting-marks-to-a-mail-batch</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MuPDF.NET" Version="$(ArtifexMuPDFNetVersion)" />
+    <ProjectReference Include="..\..\Common\Cookbook.Common.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,66 @@
+agreement_signed.pdf: 2 pages
+agreement_counterpart.pdf: 3 pages
+agreement_hr_file.pdf: 3 pages
+5 approved redactions in approved_redactions.csv
+agreement_signed.pdf
+  R1  page 1
+  R2  page 1  (text also 1x outside its context)
+  R3  page 1
+  R4  page 1, page 1
+  R5  page 2
+agreement_counterpart.pdf
+  R1  no match
+  R2  page 2  (text also 1x outside its context)
+  R3  page 2
+  R4  page 2, page 2
+  R5  page 3
+agreement_hr_file.pdf
+  R1  page 1
+  R2  page 1  (text also 1x outside its context)
+  R3  page 1
+  R4  page 1, page 2
+  R5  page 3
+agreement_signed.pdf
+  R1  redacted   page 1
+  R2  redacted   page 1; the text also appears 1x outside the approved context, not redacted
+  R3  redacted   page 1
+  R4  ambiguous  2 matches (page 1, page 1); none redacted
+  R5  redacted   page 2
+agreement_counterpart.pdf
+  R1  not found  approved text not in this copy; nothing redacted
+  R2  redacted   page 2; the text also appears 1x outside the approved context, not redacted
+  R3  redacted   page 2
+  R4  ambiguous  2 matches (page 2, page 2); none redacted
+  R5  redacted   page 3
+agreement_hr_file.pdf
+  R1  redacted   page 1
+  R2  redacted   page 1; the text also appears 1x outside the approved context, not redacted
+  R3  redacted   page 1
+  R4  ambiguous  2 matches (page 1, page 2); none redacted
+  R5  redacted   page 3
+page 2: 49 characters removed that were not approved
+words damaged: acknowledges, prepared, Marsh., These, include, flexible, break, times, private, space
+page 3: -18 characters removed that were not approved
+words damaged: 
+agreement_signed.pdf: 2 page(s) with damaged neighbouring text
+agreement_counterpart.pdf: 2 page(s) with damaged neighbouring text
+agreement_hr_file.pdf: 2 page(s) with damaged neighbouring text
+redacted/agreement_signed.pdf: 4 of 5 approvals applied
+redacted/agreement_counterpart.pdf: 3 of 5 approvals applied
+redacted/agreement_hr_file.pdf: 4 of 5 approvals applied
+redacted/agreement_signed.pdf: FAILED
+    page 1: text differs from original minus approved redactions
+    page 2: text differs from original minus approved redactions
+redacted/agreement_counterpart.pdf: FAILED
+    page 2: text differs from original minus approved redactions
+    page 3: text differs from original minus approved redactions
+redacted/agreement_hr_file.pdf: FAILED
+    page 1: text differs from original minus approved redactions
+    page 3: text differs from original minus approved redactions
+redacted/agreement_signed.pdf: needs review
+    R4 (third-party name): ambiguous, 2 matches (page 1, page 1); none redacted
+redacted/agreement_counterpart.pdf: needs review
+    R1 (home address): not found, approved text not in this copy; nothing redacted
+    R4 (third-party name): ambiguous, 2 matches (page 2, page 2); none redacted
+redacted/agreement_hr_file.pdf: needs review
+    R4 (third-party name): ambiguous, 2 matches (page 1, page 2); none redacted

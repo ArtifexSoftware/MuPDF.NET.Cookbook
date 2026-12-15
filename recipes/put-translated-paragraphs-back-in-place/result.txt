@@ -1,0 +1,55 @@
+p1-01  12 pt #595959     A B
+p1-02  8 pt #595959      Northgate Tools Ltd · CD-18 · Document EN-0426
+p1-03  22 pt bold #0d4080 CD-18 Cordless Drill
+p1-04  12 pt #595959     Quick start and safety guide
+p1-05  12 pt bold #0d4080 Before first use
+p1-06  10 pt #000000     Unpack the drill and check that the battery, charger and bit s
+p1-07  12 pt bold #0d4080 Charging the battery
+p1-08  10 pt #000000     Slide the battery into the charger until it clicks. The green 
+p1-09  12 pt bold #0d4080 Drilling
+p1-10  10 pt #000000     Set the speed selector to 1 for screws and to 2 for drilling. 
+p1-11  12 pt bold #0d4080 Changing bits
+p1-12  10 pt #000000     Open the chuck by turning it to the left, insert the bit, and 
+p1-13  10 pt #000000     <b>Warning:</b> remove the battery before you change bits or c
+p1-14  8 pt #595959      Figure 1: battery release (A) and speed selector (B).
+p2-01  8 pt #595959      Northgate Tools Ltd · CD-18 · Document EN-0426
+p2-02  12 pt bold #0d4080 Care and storage
+p2-03  10 pt #000000     Clean the drill with a dry cloth. Do not use water or solvents
+p2-04  12 pt bold #0d4080 Disposal
+p2-05  10 pt #000000     Do not put the drill or the battery in household waste. Take t
+p2-06  12 pt bold #0d4080 Warranty
+p2-07  10 pt #000000     The drill has a two-year warranty from the date of purchase. K
+18 of 21 paragraphs translated
+all 21 original paragraphs fit their boxes at full size
+p1-03  fits       100%  CD-18 Akku-Bohrschrauber
+p1-04  fits       100%  Kurzanleitung und Sicherheitshinweise
+p1-05  fits       100%  Vor dem ersten Gebrauch
+p1-06  reduced     89%  Packen Sie den Bohrschrauber aus und prüfen Sie, ob Akk
+p1-07  fits       100%  Akku laden
+p1-08  reduced     95%  Schieben Sie den Akku in das Ladegerät, bis er einraste
+p1-09  fits       100%  Bohren
+p1-10  reduced     87%  Stellen Sie den Drehzahlwahlschalter für Schrauben auf 
+p1-11  fits       100%  Bits wechseln
+p1-12  overflow    85%  Öffnen Sie das Bohrfutter durch Drehen nach links, setz
+p1-13  reduced     92%  <b>Warnung:</b> Nehmen Sie den Akku heraus, bevor Sie B
+p1-14  fits       100%  Abbildung 1: Akku-Entriegelungstaste (A) und Drehzahlwa
+p2-02  fits       100%  Pflege und Aufbewahrung
+p2-03  overflow    85%  Reinigen Sie den Bohrschrauber mit einem trockenen Tuch
+p2-04  fits       100%  Entsorgung
+p2-05  reduced     96%  Entsorgen Sie Bohrschrauber und Akku nicht im Hausmüll.
+p2-06  fits       100%  Garantie
+p2-07  overflow    85%  Auf den Bohrschrauber gibt es zwei Jahre Garantie ab Ka
+3 of 18 translated paragraphs need an editor:
+
+p1-12 on page 1: needs 5.9 pt more height at 85%
+    original:    Open the chuck by turning it to the left, insert the bit, and turn the
+    translation: Öffnen Sie das Bohrfutter durch Drehen nach links, setzen Sie das Bit 
+p2-03 on page 2: needs 5.9 pt more height at 85%
+    original:    Clean the drill with a dry cloth. Do not use water or solvents. Store 
+    translation: Reinigen Sie den Bohrschrauber mit einem trockenen Tuch. Verwenden Sie
+p2-07 on page 2: needs 6.2 pt more height at 85%
+    original:    The drill has a two-year warranty from the date of purchase. Keep your
+    translation: Auf den Bohrschrauber gibt es zwei Jahre Garantie ab Kaufdatum. Bewahr
+leaflet_de.pdf passed: 18 translations placed and checked, 3 untranslated paragraphs kept, 3 overflows marked
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\put-translated-paragraphs-back-in-place\leaflet_de.pdf
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\put-translated-paragraphs-back-in-place\translation_fit.csv

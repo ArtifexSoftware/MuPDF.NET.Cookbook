@@ -1,0 +1,24 @@
+1. (Agreement) "shall deliver all Products within forty-five (45) days of the Purchase Order Date"
+2. (Agreement) "Time is of the essence with respect to all delivery obligations under this Agreement"
+3. (Agreement) "Buyer may cancel the affected Purchase Order without liability and recover any amounts prepaid"
+4. (Hart Email) "the shipment has not arrived and no revised date has been provided"
+5. (Hart Email) "we are cancelling Purchase Order 4471 effective immediately"
+6. (Agreement) "sixty (60) days to deliver"
+1  ok                Agreement p.2                          shall deliver all Products within forty-five 
+2  multiple matches  Agreement p.2, Agreement p.4           Time is of the essence with respect to all de
+3  multiple matches  Agreement p.3, Hart Email p.1          Buyer may cancel the affected Purchase Order 
+4  ok                Hart Email p.1                         the shipment has not arrived and no revised d
+5  ok                Hart Email p.2                         we are cancelling Purchase Order 4471 effecti
+6  not found         -                                      sixty (60) days to deliver
+Exhibit A-1: Agreement page 2 -> bundle page 4
+Exhibit A-2: Agreement page 3 -> bundle page 5
+Exhibit B-1: Hart Email page 1 -> bundle page 7
+Exhibit B-2: Hart Email page 2 -> bundle page 8
+memo_with_exhibits.pdf: 8 pages
+1  Ex. A-1  ok                shall deliver all Products within forty-five (45) 
+2  Ex. A-1  multiple matches  Time is of the essence with respect to all deliver
+3  Ex. A-2  multiple matches  Buyer may cancel the affected Purchase Order witho
+4  Ex. B-1  ok                the shipment has not arrived and no revised date h
+5  Ex. B-2  ok                we are cancelling Purchase Order 4471 effective im
+6  Ex. -    not found         sixty (60) days to deliver
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\build-a-legal-exhibit-from-memo-citations\memo_with_exhibits.pdf

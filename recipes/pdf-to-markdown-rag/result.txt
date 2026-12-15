@@ -1,0 +1,56 @@
+﻿invalid font - FontDescriptor missing
+invalid font - FontDescriptor missing
+invalid font - FontDescriptor missing
+invalid font - FontDescriptor missing
+Saved sample.pdf with 2 pages
+layoutEnabled=True layoutAvailable=True
+Using pymupdf-layout (2.2) for document processing.
+
+# **Quarterly Report** 
+
+Revenue grew **18%** year over year, driven by strong demand for document AI. 
+
+## **Regional results** 
+
+|**Region**|**Revenue ($M)**|**Growth**|
+|---|---|---|
+|EMEA|42.1|+21%|
+|Americas|58.7|+15%|
+|APAC|23.4|+19%|
+
+
+
+## **Outlook** 
+
+We expect continued growth as more teams build retrieval-augmented generation pipelines. 
+
+- Expand partner network 
+
+- Launch new SDK features 
+
+
+
+Using pymupdf-layout (2.2) for document processing.
+3 chunks
+
+[c0] page 1 · Quarterly Report · 24 tokens
+# **Quarterly Report**
+Revenue grew **18%** year over year, driven by strong demand for document AI.
+
+[c1] page 1 · Quarterly Report > Regional results · 32 tokens
+## **Regional results**
+|**Region**|**Revenue ($M)**|**Growth**|
+|---|---|---|
+|EMEA|42.1|+21%|
+|Americas|58.7|+15%|
+|APAC|23.4|+19%|
+
+[c2] page 2 · Quarterly Report > Outlook · 37 tokens
+## **Outlook**
+We expect continued growth as more teams build retrieval-augmented generation pipelines.
+- Expand partner network
+- Launch new SDK features
+
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\pdf-to-markdown-rag\sample.pdf
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\pdf-to-markdown-rag\sample.md
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\pdf-to-markdown-rag\page1.png

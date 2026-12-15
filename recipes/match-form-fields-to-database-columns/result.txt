@@ -1,0 +1,63 @@
+14 fields in supplier_registration.pdf
+
+Text1       Text      p1  "Legal business name"   (tooltip "Legal name")
+Text2       Text      p1  "Doing business as (if different)"
+Text3       Text      p1  "Federal tax ID (EIN)"   (tooltip "EIN, format 00-0000000"; max 10 characters)
+Dropdown2   ComboBox  p1  "Type of organization"   (5 choices)
+Text4       Text      p1  "Street address"
+Text5       Text      p1  "City"
+Dropdown1   ComboBox  p1  "State"   (7 choices)
+Text6       Text      p1  "ZIP code"   (tooltip "5-digit ZIP"; max 5 characters)
+Text7       Text      p1  "Contact person"
+Text8       Text      p1  "Telephone"
+Text9       Text      p1  "Email address"
+Check Box1  CheckBox  p1  "Minority-owned business"
+Check Box2  CheckBox  p1  "Small business (fewer than 50 employees)"
+Text10      Text      p1  "Date"
+Text1       "Legal business name"               -> legal_name      score 1.0
+Text2       "Doing business as (if different)"  -> trading_name    score 1.0
+Text3       "Federal tax ID (EIN)"              -> ein             score 1.0
+Dropdown2   "Type of organization"              -> org_type        score 1.0
+Text4       "Street address"                    -> street          score 1.0
+Text5       "City"                              -> city            score 1.0
+Dropdown1   "State"                             -> state           score 1.0
+Text6       "ZIP code"                          -> postal_code     score 1.0
+Text7       "Contact person"                    -> contact_name    score 1.0
+Text8       "Telephone"                         -> contact_phone   score 1.0
+Text9       "Email address"                     -> contact_email   score 1.0
+Check Box1  "Minority-owned business"           -> minority_owned  score 0.67
+Check Box2  "Small business (fewer than 50 em"  -> small_business  score 1.0
+Text10      "Date"                              -> ?  no match
+14 of 14 fields mapped; saved to mapping.json
+fields left empty: none
+columns not on the form: supplier_id, account_manager, notes
+Text1       legal_name      saved 'Harbour Light Marine Supplies, Inc.'    ok
+Text2       trading_name    saved 'Harbour Light'                          ok
+Text3       ein             saved '91-4417720'                             ok
+Dropdown2   org_type        saved 'LLC'                                    not one of the field's choices
+Text4       street          saved '1200 Quay Street, Suite 4'              ok
+Text5       city            saved 'Port Ellis'                             ok
+Dropdown1   state           saved 'Washington'                             not one of the field's choices
+Text6       postal_code     saved '98110-2231'                             10 characters, field allows 5
+Text7       contact_name    saved 'Dana Whitfield'                         ok
+Text8       contact_phone   saved '(360) 555-0190'                         ok
+Text9       contact_email   saved 'dana@harbourlight.example'              ok
+Check Box1  minority_owned  saved 'Off'                                    ok
+Check Box2  small_business  saved 'Yes'                                    ok
+Text10      registered_on   saved '2026-11-30'                             ok
+Text1       legal_name      saved 'Harbour Light Marine Supplies, Inc.'    ok
+Text2       trading_name    saved 'Harbour Light'                          ok
+Text3       ein             saved '91-4417720'                             ok
+Dropdown2   org_type        saved 'Limited liability company'              ok
+Text4       street          saved '1200 Quay Street, Suite 4'              ok
+Text5       city            saved 'Port Ellis'                             ok
+Dropdown1   state           saved 'WA'                                     ok
+Text6       postal_code     saved '98110'                                  ok
+Text7       contact_name    saved 'Dana Whitfield'                         ok
+Text8       contact_phone   saved '(360) 555-0190'                         ok
+Text9       contact_email   saved 'dana@harbourlight.example'              ok
+Check Box1  minority_owned  saved 'Off'                                    ok
+Check Box2  small_business  saved 'Yes'                                    ok
+Text10      registered_on   saved '11/30/2026'                             ok
+
+all fields pass; mapping.json updated
