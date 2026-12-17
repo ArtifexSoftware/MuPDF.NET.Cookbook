@@ -1,0 +1,4 @@
+754: Operating income, 2025 (page 1, table 1)
+4,100 True
+754 False
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\cite-the-table-cell-not-the-page\evidence_cell.png

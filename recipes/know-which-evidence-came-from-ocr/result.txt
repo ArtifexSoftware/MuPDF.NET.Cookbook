@@ -1,0 +1,10 @@
+1 native        Net revenue increased 12% to $4.1 billion
+1 ocr-runtime   In our opinion, the statements present fairly
+2 ocr-layer     The Board approved a dividend of $1.20 per share
+1 not-found     Revenue in Asia doubled
+{'page': 1, 'native_chars': 250, 'ocr_layer_chars': 0, 'images_without_text': [Rect(76.68852, 235, 464.49847, 294.60913)]}
+{'page': 2, 'native_chars': 0, 'ocr_layer_chars': 146, 'images_without_text': []}
+Using pymupdf-layout (2.2) for document processing.
+Using RapidOCR for OCR processing.
+OCR on page.Number=0/1.
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\know-which-evidence-came-from-ocr\acme_mixed.pdf

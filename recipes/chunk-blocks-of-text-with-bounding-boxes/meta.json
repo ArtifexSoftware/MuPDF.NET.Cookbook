@@ -1,0 +1,15 @@
+{
+  "title": "Chunked Documents with MuPDF.NET",
+  "description": "Chunk blocks of text with bounding boxes using MuPDF.NET.",
+  "tags": [
+    "AI",
+    "Citations",
+    "PDF",
+    "Grounding"
+  ],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "pythonSlug": "chunk-blocks-of-text-with-bounding-boxes"
+}

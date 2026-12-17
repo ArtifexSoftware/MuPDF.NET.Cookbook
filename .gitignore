@@ -40,6 +40,11 @@ Desktop.ini
 
 ## Jupyter
 .ipynb_checkpoints/
+__pycache__/
+
+## Local scratch (do not publish)
+temp-bare-git/
+_build_*.py
 
 ## NuGet
 *.nupkg

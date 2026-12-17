@@ -1,0 +1,29 @@
+acme_report.pdf p1 Net revenue increased 12% to $4.1 billion
+acme_report.pdf p1 Operating margin improved to 18.4%
+0.91 page 1
+12% -> 10%
+q1  acme_report.pdf  p1   verified
+q1  acme_report.pdf  p1   verified
+q2  acme_report.pdf  p1   close match      0.91 ['12% -> 10%']
+q2  acme_report.pdf  p1   verified
+q2  acme_report.pdf  p1   not found        0.31
+q3  acme_report.pdf  p1   wrong page
+q3  acme_report.pdf  p2   verified
+q3  acme_report.pdf  p2   close match      0.89 ['same words, different order']
+q4  invoice.pdf      p1   verified
+q4  invoice.pdf      p1   verified
+q4  invoice.pdf      p1   close match      0.75 ['45 -> 30']
+q5  acme_10k.pdf     p54  missing document
+{
+  "citations": 12,
+  "verified": 6,
+  "wrong page": 1,
+  "close match": 3,
+  "not found": 1,
+  "missing document": 1,
+  "unsupported_rate": 0.417
+}
+42% of citations were not found in their sources
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\catch-hallucinated-citations\citation_check.pdf
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\catch-hallucinated-citations\citation_check.csv
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\catch-hallucinated-citations\citation_check.png

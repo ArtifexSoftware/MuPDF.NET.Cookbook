@@ -1,0 +1,12 @@
+vendor          Northwind Cloud Services Ltd.  verified   page 1
+invoice_number  INV-2026-0417                  verified   page 1
+invoice_date    2026-10-15                     verified   page 1
+due_date        2026-11-14                     verified   page 1
+po_number       PO-88213                       verified   page 1
+subtotal        13350.0                        verified   page 1
+tax             2670.0                         verified   page 1
+total           16200.0                        mismatch   page 1  printed: 16,020.00
+bank_account    43210987                       verified   page 1
+vat_number      GB 123 4567 89                 not found  
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\verify-ai-extracted-values-against-the-pdf\invoice_checked.pdf
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\verify-ai-extracted-values-against-the-pdf\invoice_checked.png

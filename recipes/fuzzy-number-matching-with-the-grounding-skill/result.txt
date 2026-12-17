@@ -1,0 +1,40 @@
+[]
+6 quads
+{
+  "claim": null,
+  "cited_text": "Refunds are issued within 14 days",
+  "found": true,
+  "page_number": 1,
+  "rect": [
+    131.3,
+    202,
+    327,
+    217.1
+  ]
+}
+quote                                                                    default  fuzzy
+runs for 24 months from the effective date                               False    True
+periods of 12 months unless either party gives 90 days' written notice   False    True
+The annual fee is 250,000 dollars, rising by 3% each year                False    True
+The annual fee is 250 thousand dollars                                   False    True
+maintain availability of 99 percent                                      False    True
+Support is provided in 3 8-hour shifts, 5 days a week                    False    True
+Records are retained for 7 years after termination                       False    True
+Refunds are issued within 30 days                fuzzy=False
+maintain availability of 99.9%                   fuzzy=False
+Support is provided in 38-hour shifts            fuzzy=False
+renews for further periods of 24 months          fuzzy=False
+{
+  "claim": null,
+  "cited_text": "within 14 days",
+  "found": true,
+  "page_number": 1,
+  "rect": [
+    229.1,
+    202,
+    327,
+    217.1
+  ]
+}
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\fuzzy-number-matching-with-the-grounding-skill\northwind_agreement.pdf
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\fuzzy-number-matching-with-the-grounding-skill\refunds.png
