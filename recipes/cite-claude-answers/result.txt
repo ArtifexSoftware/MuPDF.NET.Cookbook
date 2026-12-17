@@ -1,0 +1,56 @@
+'Net revenue increased 12% to $4.1 billion': exact
+'Net revenue increasd 12% to $4.1 billion': fuzzy
+  REVIEW: distance 1, matched 'Net revenue increased 12% to $4.1 billion'
+'Operating margin improved to 18.9%': fuzzy
+  REVIEW: distance 1, matched 'Operating\nmargin improved to 18.4%'
+'The company acquired a solar energy business.': not_found
+exact     page 1       Net revenue increased 12% to $4.1 billion
+exact     page 1       Operating margin improved to 18.4%
+exact     page 2       the three largest customers accounted for 31% of net revenue
+[
+  {
+    "claim": "Acme's net revenue increased 12% to $4.1 billion and operating margin improved to 18.4%. Customer concentration is a reported risk: the three largest customers accounted for 31% of net revenue.",
+    "cited_text": "Net revenue increased 12% to $4.1 billion",
+    "found": true,
+    "status": "exact",
+    "needs_review": false,
+    "page_number": 1,
+    "rect": [
+      171.6,
+      104.5,
+      375.2,
+      119.6
+    ]
+  },
+  {
+    "claim": "Acme's net revenue increased 12% to $4.1 billion and operating margin improved to 18.4%. Customer concentration is a reported risk: the three largest customers accounted for 31% of net revenue.",
+    "cited_text": "Operating margin improved to 18.4%",
+    "found": true,
+    "status": "exact",
+    "needs_review": false,
+    "page_number": 1,
+    "rect": [
+      72,
+      120.7,
+      378.9,
+      152.1
+    ]
+  },
+  {
+    "claim": "Acme's net revenue increased 12% to $4.1 billion and operating margin improved to 18.4%. Customer concentration is a reported risk: the three largest customers accounted for 31% of net revenue.",
+    "cited_text": "the three largest customers accounted for 31% of net revenue",
+    "found": true,
+    "status": "exact",
+    "needs_review": false,
+    "page_number": 2,
+    "rect": [
+      72,
+      88.2,
+      386.9,
+      119.6
+    ]
+  }
+]
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\cite-claude-answers\acme_annual_report.pdf
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\cite-claude-answers\acme_highlighted.pdf
+Saved: D:\Artifex\Work\MuPDF.NET.Cookbook\Output\cite-claude-answers\acme_highlighted.png

@@ -1,0 +1,10 @@
+{
+  "title": "Fuzzy Number Matching for Grounded Citations",
+  "description": "Match numbers in AI quotes against their word equivalents in a PDF",
+  "tags": ["AI", "Citations", "PDF", "Grounding"],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "pythonSlug": "fuzzy-number-matching-with-the-grounding-skill"
+}

@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>MuPDF.NET.Cookbook.KeepPageCoordinatesWithYourRagChunks</RootNamespace>
+    <AssemblyName>keep-page-coordinates-with-your-rag-chunks</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MuPDF.NET" Version="$(ArtifexMuPDFNetVersion)" />
+    <ProjectReference Include="..\..\Common\Cookbook.Common.csproj" />
+  </ItemGroup>
+</Project>

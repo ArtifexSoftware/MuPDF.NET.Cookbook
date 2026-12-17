@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>MuPDF.NET.Cookbook.AskPdfWithCitations</RootNamespace>
+    <AssemblyName>ask-pdf-with-citations</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MuPDF.NET" Version="$(ArtifexMuPDFNetVersion)" />
+    <PackageReference Include="OpenAI" Version="2.15.0" />
+    <ProjectReference Include="..\..\Common\Cookbook.Common.csproj" />
+  </ItemGroup>
+</Project>

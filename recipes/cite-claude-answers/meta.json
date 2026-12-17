@@ -1,0 +1,10 @@
+{
+  "title": "Cite Claude Answers",
+  "description": "Locate Claude citations with exact search and SearchForFuzzy, highlight review candidates, and export page coordinates with review status.",
+  "tags": ["AI", "Citations", "PDF", "Grounding"],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "pythonSlug": "cite-claude-answers"
+}

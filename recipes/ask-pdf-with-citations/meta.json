@@ -1,0 +1,15 @@
+{
+  "title": "Ask a PDF and Highlight the Evidence",
+  "description": "Answer questions from a PDF with page citations, verify each quoted passage, and create a copy with the evidence highlighted using MuPDF.NET.",
+  "tags": [
+    "AI",
+    "Citations",
+    "PDF",
+    "Grounding"
+  ],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "pythonSlug": "ask-pdf-with-citations"
+}

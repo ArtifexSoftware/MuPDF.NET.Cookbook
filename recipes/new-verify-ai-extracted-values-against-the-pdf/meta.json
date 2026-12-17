@@ -1,0 +1,16 @@
+{
+  "title": "Verify AI-Extracted Values Against the PDF",
+  "description": "An LLM pulls fields out of an invoice. Before anyone relies on them, check each value against the document and show where it is printed. Clearer rewrite of the same recipe.",
+  "tags": [
+    "AI",
+    "Citations",
+    "PDF",
+    "Grounding",
+    "LLM"
+  ],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "pythonSlug": "verify-ai-extracted-values-against-the-pdf"
+}
